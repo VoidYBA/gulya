@@ -401,12 +401,12 @@ end
 
 function AirflowCompat:CreateWindow(config)
     config = config or {}
-    local title = config.Title or "Methion"
+    local title = config.Title or "Pr1de"
     local rawWindow = AirflowLibrary:CreateWindow({
-        Name = config.Name or "Methion",
+        Name = config.Name or "Pride Hub",
         Title = title,
-        Theme = config.Theme or "Halloween",
-        LoadingSubtitle = config.Author or "by Diablo",
+        Theme = config.Theme or "Default",
+        LoadingSubtitle = config.Author or "by Profi",
         Icon = config.Icon or "rbxthumb://type=Asset&id=108858394161442&w=150&h=150",
         Size = config.Size or UDim2.fromOffset(580, 460),
         MinSize = Vector2.new(560, 380),
@@ -419,7 +419,7 @@ function AirflowCompat:CreateWindow(config)
             Enabled = true,
             Duration = 1.1,
             Title = title,
-            Text = "Preparing Methion",
+            Text = "Preparing Pride Hub",
             Steps = { "Loading components", "Building controls", "Ready" },
         },
         ConfigurationSaving = {
@@ -4478,11 +4478,11 @@ function Loops.counter()
 end
 
 local Window = AirflowCompat:CreateWindow({
-    Title = "Methion",
-    Author = "by Diablo",
-    Icon = "rbxthumb://type=Asset&id=108858394161442&w=150&h=150",
-    Theme = "Halloween",
-    Folder = "Methion",
+    Title = "Pride Hub",
+    Author = "by Profi",
+    Icon = "",
+    Theme = "Default",
+    Folder = "PrideHubFolder",
     Size = UDim2.fromOffset(820, 580),
     Transparent = true,
     Resizable = true,
